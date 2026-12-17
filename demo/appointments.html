@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo clinic bookings — Page Watch demo</title>
+<link rel="stylesheet" href="../demo.css">
+</head>
+<body data-page="appts">
+<div class="demo-wrap">
+<header class="demo-frame">
+<p class="demo-title"><strong>Page Watch demo</strong> — fictional pages for trying Page Watch</p>
+<nav class="demo-tabs" aria-label="Demo pages">
+<a href="jobs.html">Jobs</a>
+<a href="tickets.html">Tickets</a>
+<a href="results.html">Results</a>
+<a href="prices.html">Prices</a>
+<a href="deals.html">Deals</a>
+<a href="appointments.html" aria-current="page">Appointments</a>
+</nav>
+<p class="demo-home"><a href="../index.html">Demo home</a><a href="../privacy.html">Privacy</a></p>
+</header>
+<section class="demo-controls" aria-label="Demo controls">
+<p><strong>Demo controls</strong> — changes this page so Page Watch can alert. Not part of the watched content. Demo state is stored only in this browser.</p>
+<div class="row"><button type="button" class="primary" data-action>Open a slot</button><button type="button" data-reset>Reset</button></div>
+</section>
+<main>
+<h1>Riverside Demo Clinic</h1>
+<p class="sub">A fictional clinic. No real appointments; the booking link goes nowhere real.</p>
+<div class="card">
+<div class="cal-scroll">
+<table class="cal" id="calGrid">
+<caption class="meta">Week of June 22, 2026 — all times fictional</caption>
+<thead><tr><th scope="col">Mon 22</th><th scope="col">Tue 23</th><th scope="col">Wed 24</th><th scope="col">Thu 25</th><th scope="col">Fri 26</th><th scope="col">Sat 27</th><th scope="col">Sun 28</th></tr></thead>
+<tbody>
+<tr><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td></tr>
+<tr><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td id="slot-thu-1030"><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td></tr>
+<tr><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td></tr>
+<tr><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td><td><span class="slot-full">Full</span></td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta">Rows are 9:00, 10:30, 1:00 and 3:30. The opened slot is Thursday 10:30.</p>
+</div>
+<footer class="demo-foot">Fictional demo content. Watch the calendar with Page Watch: new slot / status flip.</footer>
+</main>
+</div>
+<script src="../demo.js"></script>
+</body>
+</html>

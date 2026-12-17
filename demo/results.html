@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo exam results — Page Watch demo</title>
+<link rel="stylesheet" href="../demo.css">
+</head>
+<body data-page="results">
+<div class="demo-wrap">
+<header class="demo-frame">
+<p class="demo-title"><strong>Page Watch demo</strong> — fictional pages for trying Page Watch</p>
+<nav class="demo-tabs" aria-label="Demo pages">
+<a href="jobs.html">Jobs</a>
+<a href="tickets.html">Tickets</a>
+<a href="results.html" aria-current="page">Results</a>
+<a href="prices.html">Prices</a>
+<a href="deals.html">Deals</a>
+<a href="appointments.html">Appointments</a>
+</nav>
+<p class="demo-home"><a href="../index.html">Demo home</a><a href="../privacy.html">Privacy</a></p>
+</header>
+<section class="demo-controls" aria-label="Demo controls">
+<p><strong>Demo controls</strong> — changes this page so Page Watch can alert. Not part of the watched content. Demo state is stored only in this browser.</p>
+<div class="row"><button type="button" class="primary" data-action>Publish results</button><button type="button" data-reset>Reset</button></div>
+</section>
+<main>
+<h1>Demo Exam Board</h1>
+<p class="sub">A fictional exam board. No real candidates; example.com links go nowhere real.</p>
+<div class="card" id="resultCard">
+<p id="resultNotice">Results for the June 2026 session will be published here.</p>
+<ul class="plain" id="resultLinks"></ul>
+</div>
+<footer class="demo-foot">Fictional demo content. Watch the notice with Page Watch: text change.</footer>
+</main>
+</div>
+<script src="../demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Page Watch demo</title>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div class="demo-wrap">
+<header class="demo-frame">
+<p class="demo-title"><strong>Page Watch demo</strong> — fictional pages for trying Page Watch</p>
+<p class="demo-home"><a href="index.html">Demo home</a></p>
+</header>
+<main>
+<h1>Page Watch privacy policy</h1>
+<p>Page Watch is local-first: there is no account, no Page Watch server, and no analytics.</p>
+<h2>What is stored, and where</h2>
+<p>Your watches (page addresses, selected regions, intervals, keywords, price thresholds, channels), your notification destinations and their credentials, your recipes, your alert history, change snapshots, and the heartbeat timestamp live only in this browser's local extension storage. Nothing is synced to Page Watch or anyone else.</p>
+<h2>What leaves the browser</h2>
+<p>Only what you configure:</p>
+<ul class="site-list">
+<li>Alerts you asked for: the watch name and page address, new item titles and links, the change or a price — sent to the notification channels you configured (your Discord webhook, your Telegram chat, or your webhook URL).</li>
+<li>Credentials (a webhook URL, a Telegram bot token) are sent only to the service you configured, as required to deliver the alert. They are never logged.</li>
+<li>If you enable the local watchdog, a heartbeat carrying watch names and statuses (no page URLs, no page content) is POSTed to the endpoint you set.</li>
+</ul>
+<p>Nothing else leaves the machine. Page content you watch stays on your computer apart from the alerts above.</p>
+<h2>Permissions</h2>
+<p>The extension asks only for what it uses (storage, alarms, notifications, tab groups, scripting, active tab, plus per-site access you grant one site at a time). Each is explained in the store listing and in the dashboard under Settings &amp; privacy → Permissions &amp; privacy.</p>
+<h2>Site terms</h2>
+<p>Page Watch checks pages in your own browser on your behalf. Only watch pages you are allowed to access automatically, and follow each site's terms of service.</p>
+<h2>Deleting everything</h2>
+<p>Dashboard → Settings &amp; privacy → Clear all alerts removes the alert log. Removing the extension deletes all stored data with it.</p>
+<h2>Contact</h2>
+<p>The developer contact on the Chrome Web Store listing.</p>
+</main>
+</div>
+</body>
+</html>
